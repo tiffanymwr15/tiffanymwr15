@@ -2,7 +2,7 @@
 
 ### I build the governance tools GRC teams actually use.
 
-I'm an AIGP and CGE-P working across AI governance, security, and privacy. I publish practical GRC engineering: a Python automation portfolio, a batch review of LLM usage, and threat modeling, plus advisory work on TRACER, an IEEE privacy white paper. I'm President of the Hartford Chapter of the GRC Engineering Club and the 2026 IAPP Young Privacy Professional for Connecticut.
+I'm an AIGP and CGE-P working across AI governance, security, and privacy. I publish practical GRC engineering: a Python automation portfolio, a batch review of LLM usage, and threat modeling, plus advisory work on TRACER, an IEEE privacy framework white paper. I'm President of the Hartford Chapter of the GRC Engineering Club and the 2026 IAPP Young Privacy Professional for Connecticut.
 
 [**Portfolio →**](https://tiffanywr.com/) · [**Code →**](https://github.com/tiffanymwr15/grc-portfolio) · [**LinkedIn →**](https://www.linkedin.com/in/twalkerroper/)
 
@@ -22,4 +22,4 @@ Credentials, the NIST 800-53 assistant, and the full project writeups are on [ti
 ---
 
 **Tiffany Walker-Roper · AIGP, CGE-P**
-*AI Governance • Privacy • GRC Engineering • Vendor Risk*
+*AI Governance • Privacy • GRC Engineering • Third Party Risk*
