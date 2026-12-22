@@ -13,6 +13,7 @@ I'm an AIGP and CGE-P working across AI governance, security, and privacy. I pub
 | | |
 | --- | --- |
 | [cgep-app-starter](https://github.com/tiffanymwr15/cgep-app-starter) | 6 HIPAA Rego policies and 14 OPA unit tests in [policies/](https://github.com/tiffanymwr15/cgep-app-starter/tree/main/policies). A Conftest gate in `grc-gate.yml` checks the Terraform plan and blocks apply, Cosign evidence signing, and the evidence-vault upload when a control fails. |
+| [iso-42001-ai-kit](https://github.com/tiffanymwr15/iso-42001-ai-kit) | ISO/IEC 42001:2023 and NIST AI RMF readiness kit for TicketScribe, a fictional internal support assistant at Fabledesk. Launch-with-conditions decision, Statement of Applicability with gaps on 27 of 36 applicable controls, HTML risk dashboard, rehearsed monthly monitoring with `trust-agent` on 100 synthetic events, sample internal audit, and a Python traceability validator with pytest in CI. Synthetic data; a readiness assessment, not a certification. |
 | [GRC Engineering Portfolio](https://github.com/tiffanymwr15/grc-portfolio) | 14 Python lesson scripts, plus a CLI that prints sample output |
 | [AI Usage Governance Agent](https://github.com/tiffanymwr15/trust-agent) | Batch review of an LLM event file, not a live monitor |
 | [AI Threat Model Generator](https://github.com/tiffanymwr15/Threat-Model-Skill-for-Claude-Code) | Threat models from a system, URL, or codebase |
