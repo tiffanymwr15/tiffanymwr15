@@ -12,7 +12,7 @@ I'm an AIGP and CGE-P working across AI governance, security, and privacy. I pub
 
 | | |
 | --- | --- |
-| [cgep-app-starter](https://github.com/tiffanymwr15/cgep-app-starter) | 6 HIPAA Rego policies and 14 OPA unit tests in [policies/](https://github.com/tiffanymwr15/cgep-app-starter/tree/main/policies). A Conftest gate in `grc-gate.yml` checks the Terraform plan and blocks apply, Cosign evidence signing, and the evidence-vault upload when a control fails. |
+| [cgep-app-starter](https://github.com/tiffanymwr15/cgep-app-starter) | 6 HIPAA Rego policies and 14 OPA unit tests in [policies/](https://github.com/tiffanymwr15/cgep-app-starter/tree/main/policies). A Conftest gate in `grc-gate.yml` checks the Terraform plan and blocks apply, Cosign evidence signing, and the evidence-vault upload when a control fails. Its HIPAA OSCAL catalog, profile, and component definition are schema-validated in CI with Compliance Trestle, including drift and Rego-to-OSCAL mapping checks, and a weekly AWS-free workflow writes dated, control-mapped policy evidence on synthetic plans, attested with GitHub build provenance so anyone can verify it with one command. |
 | [GRC Engineering Portfolio](https://github.com/tiffanymwr15/grc-portfolio) | 14 Python lesson scripts, plus a CLI that prints sample output |
 | [AI Usage Governance Agent](https://github.com/tiffanymwr15/trust-agent) | Batch review of an LLM event file, not a live monitor |
 | [AI Threat Model Generator](https://github.com/tiffanymwr15/Threat-Model-Skill-for-Claude-Code) | Threat models from a system, URL, or codebase |
@@ -22,7 +22,7 @@ Credentials, the NIST 800-53 assistant, and the full project writeups are on [ti
 
 ## Tools
 
-Rego • OPA • Conftest
+Rego • OPA • Conftest • OSCAL • Compliance Trestle
 
 ---
 
