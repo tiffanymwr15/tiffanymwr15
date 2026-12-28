@@ -25,7 +25,7 @@ Credentials, the NIST 800-53 assistant, and the full project writeups are on [ti
 
 ## Tools
 
-Rego • OPA • Conftest
+Rego • OPA • Conftest • OSCAL • Compliance Trestle
 
 ---
 
